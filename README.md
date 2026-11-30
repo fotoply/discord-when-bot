@@ -1,5 +1,8 @@
 # Discord When Bot
 
+> [!IMPORTANT]
+> Repository is archived as I have stopped working on the TS version, only the Java version is maintained. See https://github.com/fotoply/when-bot-java
+
 A small Discord bot that helps groups pick dates. You run `/when`, pick a range, and everyone clicks buttons for the days they can do.
 
 **Note:** AI tools were heavily used when creating this, as an exploration into agentic coding. All of the code has been reviewed by me.
